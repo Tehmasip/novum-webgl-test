@@ -1,0 +1,9 @@
+#novum-test-card { position: fixed; z-index: 1000; left: 50%; top: 50%; transform: translate(-50%, -50%); box-sizing: border-box; width: min(400px, 92vw); max-height: 94vh; overflow: auto; padding: 28px; border-radius: 16px; background: #232a4a; color: #fff; font: 16px/1.5 system-ui, sans-serif; box-shadow: 0 12px 48px rgba(0, 0, 0, .45) }
+#novum-test-card h1 { margin: 0 0 8px; font-size: 22px; font-weight: 600 }
+#novum-test-card p { margin: 0 0 18px; color: #d5daf0 }
+#novum-test-card label { display: block; margin-bottom: 4px; font-size: 14px }
+#novum-test-card input, #novum-test-card select { box-sizing: border-box; width: 100%; margin-bottom: 16px; padding: 10px 12px; border: 1px solid #6672a5; border-radius: 10px; background: #fff; color: #14182c; font: inherit }
+#novum-test-card button { width: 100%; padding: 12px; border: 0; border-radius: 10px; background: #5468ff; color: #fff; font: inherit; font-weight: 600; cursor: pointer }
+#novum-test-card :focus-visible { outline: 3px solid #aeb8ff; outline-offset: 2px }
+#novum-test-card .small { margin: 14px 0 0; font-size: 13px }
+#novum-test-badge { position: fixed; z-index: 900; right: 8px; bottom: 6px; padding: 3px 10px; border-radius: 8px; background: rgba(12, 16, 34, .72); color: #fff; font: 12px/1.4 system-ui, sans-serif; white-space: nowrap; pointer-events: none }

@@ -11,6 +11,16 @@ Play it here: https://tehmasip.github.io/novum-webgl-test/
 - **Made-up content.** Friends, messages, companies, jobs and adverts are examples.
 - **Memory display.** The bar at the bottom shows game memory and speed. The game stops at 2048 MB.
 
+## New in version 7: please check
+
+- **Server choice.** On the computer in your Personal Space, pick US, Europe or Asia. Testers must pick the same server to meet.
+- **Picture quality.** Settings now has Automatic, Low, Medium and High. Automatic starts on Low or Medium in a browser; High is only used if you pick it. Please load the world a few times on High and report any crash or black screen. Note your graphics card or phone model.
+- **Crowds.** Far-away players lose detail, and only the nearest are drawn. Everyone stays on the map and in the player list.
+- **Scenery.** Small things far away are no longer drawn. Report anything that visibly pops in or out.
+- **Unstable internet.** Turn Wi-Fi off for 10, 30 and 80 seconds in the world. You should see "Reconnecting..." and return to the same world, close to where you were. Also try the "Go to Personal Space" button.
+- **Games on a weak connection.** Play volleyball, dance and surf with two people, then turn one player's Wi-Fi off for about 8 seconds. Volleyball should say "Weak connection. The match is paused" and continue with the same score. Your own surf run and song should not freeze.
+- **Browsers.** Safari on a Mac needs testing most, then Chrome and Edge on Windows.
+
 ## What cannot be tested here
 
 - Real login, sign-up and email codes

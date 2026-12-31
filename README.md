@@ -11,7 +11,13 @@ Play it here: https://tehmasip.github.io/novum-webgl-test/
 - **Made-up content.** Friends, messages, companies, jobs and adverts are examples.
 - **Memory display.** The bar at the bottom shows game memory and speed. The game stops at 2048 MB.
 
-## New in version 9: please check
+## New in version 10: please check
+
+- **Old menu bar after a reconnect.** When the internet came back, an old bar (My Network, Messaging, Style, Settings, Available coins) showed behind the real top bar. This is fixed. Turn Wi-Fi off for about 30 seconds in the world, turn it on again, and check that only the real bar is at the top.
+
+Reload the page once to get version 10. Nothing else has changed since version 9.
+
+## New in version 9: please keep checking
 
 - **New look.** The world is now a calm, low-poly tropical beach with a tech feel. Report anything that floats, flickers, is missing or is too dark or too bright. Say if it was day or night.
 - **Characters.** Characters, clothes and character selection should be the same as in version 8. Try several outfits, and ask another tester whether they see the right one.
@@ -22,7 +28,7 @@ Play it here: https://tehmasip.github.io/novum-webgl-test/
 
 Known: the sea floor looks a little darker and browner than before.
 
-Everyone must reload the page first. Version 8 and version 9 players cannot meet.
+Players of versions 9 and 10 can meet. Players of version 8 cannot meet them.
 
 ## Since versions 7 and 8: please keep checking
 

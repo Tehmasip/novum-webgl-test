@@ -11,7 +11,28 @@ Play it here: https://tehmasip.github.io/novum-webgl-test/
 - **Made-up content.** Friends, messages, companies, jobs and adverts are examples.
 - **Memory display.** The bar at the bottom shows game memory and speed. The game stops at 2048 MB.
 
-## New in version 11: please check
+## New in version 12: please check
+
+Everything can now be done with the keyboard. The key for each button is shown on it, and you no longer need Esc.
+
+- **Meeting people.** Look at another tester and press **E**. Their card opens: **1** call, **2** connect, **3** message, **4** resume. **G** calls at once. In a call, **V** answers, **X** declines or hangs up, and **K** switches the microphone.
+- **Keys for windows.** **T** chat, **C** messages, **P** profile, **M** map, **L** players, **R** rewards, **O** settings, **H** guides, **N** next step, **X** leave, **Tab** mouse pointer. **X** also closes games, booths, adverts and talks. Report any key that does nothing or does two things at once.
+- **Sounds.** Windows, buttons, picking things up, success, failure, messages and calls have sounds now. Tell us if any is annoying, too loud or missing.
+- **Guidance.** A small card shows the next thing worth doing. Play with a new practice account and tell us where you did not know what to do.
+- **Text and windows.** Nothing should overlap, and no text should stay after you leave, close or finish something. Please try different window sizes.
+- **Chat bubbles.** Short, long and several messages, near and far.
+- **Meeting rooms.** Book a room, then let another tester try the same one, ask to come in, and give it back.
+- **Scavenger hunt.** Countdown, time and leaderboard look new. Only people who play should see them.
+- **Game cameras.** Trivia, dance, volleyball, surf, swimming and diving. Report jumps and anything that blocks the view.
+- **Trivia.** Everybody in a world should be able to play, no matter who came first. New keys: **1** and **2** choose the mode, **Enter** starts and goes on, **A** to **D** answer, **X** leaves.
+- **Shadows, plants, street lights.** Feet should touch the ground, plants should not float, and the light should lie on the ground.
+- **Walls and traps.** Try to walk through booths and to get stuck. If you are stuck, **B** brings you back to the path. Send a screenshot of the place.
+
+Reload the page once to get version 12. Players of version 11 and older cannot meet players of version 12.
+
+Known: a friend request answers "That did not work", because the practice server has no friend requests. Level and XP are example values.
+
+## New in version 11: please keep checking
 
 - **Talking to an NPC.** Walk up to one and press E. It should turn to you, look at you, use its hands and speak a made-up island language while the text appears. One click shows the whole text. Try NPCs who stand, sit and lie down. Report anyone who looks away, stands inside you or is hidden by the camera.
 - **The voices.** Please listen with sound on. Tell us whether they are pleasant, too loud, too quiet or annoying after a while.
@@ -19,8 +40,6 @@ Play it here: https://tehmasip.github.io/novum-webgl-test/
 - **Reactions.** Start a dance battle or a volleyball match. A few NPCs (8 at most) should come to watch and cheer, then go back.
 - **The same for everyone.** Stand next to another tester and check that you both see the same NPCs doing the same things.
 - **Private calls.** Voice joining was repaired. Please make a few calls and check that both sides hear each other.
-
-Reload the page once to get version 11. Players of version 10 and older cannot meet players of version 11.
 
 ## New in version 10: please keep checking
 
